@@ -73,6 +73,5 @@ location. Keep `SKILL.md`, `references/`, `LICENSE`, and `NOTICE.md` together.
   project and user copies. When hosts share a skill folder, adjust discovery in
   the affected host to preserve the copy used by the other host.
 
-The installation record distinguishes a successful file copy from discovery and
-use in an initialized host. See [tested versions and results](../eval/phase-6-verification.md)
-and the [portability contract](compatibility.md).
+A successful file copy does not prove discovery or use in an initialized host.
+See the [portability contract](compatibility.md) for tested versions and results.

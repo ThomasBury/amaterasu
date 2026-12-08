@@ -1,1 +1,0 @@
-L1: Before: 10 failures / 1000 requests. After: 20 / 2000.

@@ -136,7 +136,7 @@ reader comprehension or correct evidence assessment.
 See [NOTICE.md](../NOTICE.md) for distribution boundaries. The expected advantage
 is a testable hypothesis: fewer false accusations, better preservation of
 qualifications and commitments, better comprehension, and useful responses
-across roles. The [historical research protocol](../eval/research-protocol.md)
-proposes ways to test it; no such result is available. Failure
-to show an advantage should lead to simplification or removal of the affected
-functionality, not stronger marketing language.
+across roles. The [naive-prompt benchmark](../evals/README.md) tests Kagami's
+share of it: issues caught and false accusations, against the same request
+without the skill. Failure to show an advantage should lead to simplification or
+removal of the affected functionality, not stronger marketing language.
