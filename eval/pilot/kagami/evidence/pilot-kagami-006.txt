@@ -1,1 +1,0 @@
-L1: Difference test p = 0.3; no equivalence margin or equivalence test was specified.

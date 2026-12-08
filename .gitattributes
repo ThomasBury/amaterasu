@@ -1,3 +1,4 @@
 eval/check.sh text eol=lf
-eval/pilot/**/*.json text eol=lf
-eval/pilot/**/*.txt text eol=lf
+evals/run.sh text eol=lf
+evals/holdout.sha256 text eol=lf
+evals/holdout/** text eol=lf

@@ -38,8 +38,10 @@ private prompts to its model provider.
 
 **Activate** for requested verification or critical analysis of semantic substance,
 corporate rhetoric, factual support, arguments, numbers, and technical or product
-claims and promises in URLs, pasted posts, articles, or papers. Do not silently
-turn an ordinary editing request into a credibility investigation.
+claims and promises in URLs, pasted posts, ads, pitches, memos, slides, quotations,
+articles, or papers, including casual requests such as “Is this true?”,
+“Thoughts?”, or “Good to use?”. Do not silently turn an ordinary editing,
+translation, or summary request into a credibility investigation.
 
 **Inputs:** a URL, pasted post, article, or paper, relevant context, and supplied
 evidence. Retrieve the reviewed item and supplied comparison sources with available
@@ -71,6 +73,10 @@ conclusion.
    and access dates. Distinguish unchecked from attempted but inconclusive checks.
 3. Identify the inference connecting grounds to conclusions, including
    assumptions, qualifications, exceptions, and plausible alternative explanations.
+   Test common moves: quotations and attributions, cited studies and statistics,
+   success stories offered as a rule (typical outcomes and missing cases),
+   before–after changes or correlations offered as cause, and health, money, or
+   safety advice (authoritative guidance).
 4. For numbers, check denominators, units, baselines, absolute versus relative
    changes, uncertainty, and selection. For product claims, check workload,
    comparison conditions, implementation maturity, and demonstrated versus
@@ -94,6 +100,13 @@ conclusion.
    substance, including paraphrases, while preserving conditions and dates.
    Repetition is not independent confirmation; absence from this set is not
    originality. Prior reviews do not verify uninspected underlying sources.
+
+**Tools:** settle checkable points with tools rather than memory. For public
+material, search and open original or authoritative sources for consequential
+quotations, studies, statistics, guidance, and public organizations' claims;
+skip vague wording, opinions, and anecdotes. For private material, work from the
+supplied text and offer the public checks. Recompute numbers, with a calculation
+tool when available. Without a tool or access, mark claims not checked.
 
 **Output:** a short verdict followed by up to five material findings, ordered by
 consequence. Each includes a short exact quotation/location, the specific problem

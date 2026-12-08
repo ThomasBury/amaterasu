@@ -2,3 +2,6 @@
 /.phase7-private/
 __pycache__/
 .pytest_cache/
+# Benchmark runs: keep summary.md and aggregate-result.json; traces hold fetched web pages.
+evals/results/*/report.html
+evals/results/*/traces/

@@ -30,7 +30,10 @@ Defects fell from 2% to 1%, a 50-percentage-point decrease.
 > measurements or explaining the change requires more evidence.
 
 Amaterasu is experimental. Review quality depends on the host model and the
-sources it can access.
+sources it can access. On a small [benchmark](evals/README.md#results), Kagami
+caught as many issues in held-back cases as the same question asked without
+it, made no false accusations, and checked public claims on the web, with
+longer answers.
 
 ## Contents
 
@@ -49,11 +52,11 @@ OpenCode and Pi commands install Kagami only and use the Skills CLI, which
 requires Node.js and npm. You can use the skills without Python.
 
 For other installation scopes, updates, manual copying, and troubleshooting,
-see the [installation guide](docs/installation.md). For tested versions and
-runtime limits, see the [installation check record](eval/phase-6-verification.md).
-Runtime checks passed on Codex and OpenCode. Pi installation and update were
-exercised, but the Pi runtime was unavailable. Claude Code was unavailable, so
-its installation and runtime checks are outstanding.
+see the [installation guide](docs/installation.md). Tested versions and runtime
+limits are in the [portability contract](docs/compatibility.md). Kagami ran on
+Claude Code and OpenCode. On Codex it completed a review but read its references
+through a substitute tool because the shell sandbox failed. Pi installation and
+update work; the Pi runtime was not available for testing.
 
 ### Claude Code
 
@@ -223,10 +226,11 @@ follows from it. They distinguish missing evidence from contradictory evidence
 and assess the material without scoring people or inferring intent from a
 missed promise.
 
+- [Benchmark](evals/README.md) compares Kagami with the same request made
+  without it, and holds the latest results.
 - [Skill contracts](docs/contracts.md) describe each skill’s intended behavior.
 - [Evidence register](docs/evidence.md) explains the methods and their limits.
-- [Evaluation guide](eval/README.md) gives file checks and manual review scenarios.
-- [Roadmap](MILESTONES.md) records completed work and proposed research.
+- [Roadmap](MILESTONES.md) records completed and planned work.
 
 To report a problem, share a nonconfidential example, your host and model, and
 what Kagami missed, unfairly flagged, or made unnecessarily verbose.
