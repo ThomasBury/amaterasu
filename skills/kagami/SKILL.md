@@ -1,6 +1,6 @@
 ---
 name: kagami
-description: Review URLs, pasted posts, articles, and papers for empty language, unsupported claims, misleading reasoning, numbers, and promises. Optionally compare with existing coverage. Retrieve supplied material first, then use bounded public research where permitted. Use for requested verification or critical analysis, not ordinary editing alone.
+description: Fact-check and critically review content the user shares, such as social or LinkedIn posts, ads, sales pitches, company memos and emails, slides, quotations, articles, papers, or URLs. Use when the user asks, even casually, whether it is true, accurate, legit, right, misleading, or safe to believe, share, quote, buy, or act on ("Is this true?", "Thoughts?", "Is he right?", "Anything wrong with it?", "Good to use?"). Separates sound material from unsupported or misattributed claims, misleading numbers and reasoning, empty wording, and promises, and checks public claims with bounded web research. Optionally compares with existing coverage. Not for editing, rewriting, translating, or summarizing alone.
 license: MIT
 ---
 
@@ -58,7 +58,13 @@ private prompts to its model provider.
    first, including supplied comparison sources when comparison is requested;
    record source identity, author, date, location, and narrow relationship.
    Evaluate meaning, support, and inference separately, including assumptions,
-   exceptions, qualifications, and plausible alternatives.
+   exceptions, qualifications, and plausible alternatives. Test the moves such
+   content often relies on: a quotation or attribution (did that person say it?),
+   a cited study or statistic (does the original exist and say this, about these
+   people?), success stories offered as a rule (what typically happens, and who is
+   missing?), a before–after change or correlation offered as cause (what else
+   explains it?), and health, money, or safety advice (what does authoritative
+   guidance say?).
 4. For numbers or product claims, also read
    [numbers and product claims](references/numbers-and-product-claims.md).
    Recompute simple arithmetic with available tools; show units, denominators,
@@ -89,6 +95,24 @@ private prompts to its model provider.
    a contradicted claim does not establish intentional deception. Explicitly
    recognize substantive, well-supported material, including a review with no
    material problems.
+
+## Tools
+
+Settle checkable points with tools rather than memory, within the budget and
+privacy boundary above.
+
+- **Web search and fetch.** For public material, search before concluding on a
+  consequential, checkable public claim: a quotation, a named study or statistic,
+  health or financial guidance, or a public organization's claim. Find the
+  original or an authoritative source, open it, and cite what it says; a snippet
+  is only a lead. Load deferred web tools when needed. Do not search vague
+  wording, opinions, or personal anecdotes. For private material, rule 6
+  applies: work from the supplied text and offer the public checks you would run.
+- **Calculation.** Recompute every number you rely on, such as percentages,
+  multiples, growth, averages, and costs. Use a code or calculator tool when one
+  is available and the arithmetic takes more than one step.
+- **No tool or no access.** Mark the claim **not checked** and say what would
+  settle it; do not present memory as a checked fact.
 
 ## Response
 
