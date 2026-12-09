@@ -55,14 +55,28 @@ On the eight held-back cases, Kagami caught as many issues as the plain request
 were about half again as long and cost about twice as much. See the
 [results](evals/README.md#results).
 
+## Phase 8 — Plain reading and corporate-language pairs
+
+Started 2026-12-09.
+
+- [x] Move `layoff-email` (missed "What does it actually mean?") into `dev/`
+  and freeze two new held-back cases, `reorg-memo` and `clean-spend-freeze`,
+  before changing Kagami. The skill author wrote them.
+- [x] Add a dev pair modeled on Littrell (2026): generated-style empty statements
+  (`generated-vision-post`) and concrete corporate speech (`clean-coo-townhall`).
+- [x] Kagami fires on requests about what corporate wording means and leads with
+  a plain reading: euphemisms restated only when context fixes their meaning,
+  empty wording marked with what it leaves unsaid.
+- [ ] Run `sh evals/run.sh --tag dev`, then the held-back cases separately, and
+  update the results.
+
 ## Next
 
 - [ ] Decide whether Kagami's sourcing justifies longer and costlier answers, or
   simplify it under the decision rule in [docs/evidence.md](docs/evidence.md).
-- [ ] Before changing Kagami for the held-back misses (interpretation requests
-  such as "What does it actually mean?", unstated scale, relative risk), move
-  those cases into `evals/dev/` and freeze a new held-back set, ideally written
-  by someone other than the skill author.
+- [ ] Before changing Kagami for the remaining held-back misses (relative
+  risk), move those cases into `evals/dev/` and freeze a new held-back set,
+  ideally written by someone other than the skill author.
 - [ ] Rerun with a second answer model and judge.
 
 ## Verification and limits

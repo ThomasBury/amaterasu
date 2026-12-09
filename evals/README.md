@@ -10,7 +10,12 @@ against criteria written for that case.
 
 The content is the everyday material Kagami is for: LinkedIn-style posts, ads,
 vendor emails, company memos, slides, and quotations, plus clean controls that
-deserve little or no criticism.
+deserve little or no criticism. Two dev cases form a pair modeled on
+[Littrell (2026)](https://doi.org/10.1016/j.paid.2026.113699), which contrasted
+computer-generated corporate statements with real executive quotes:
+`generated-vision-post` has no determinate claim, and `clean-coo-townhall` uses
+the same register to say concrete, checkable things. Both are written for this
+benchmark; none of the study's items are copied.
 
 ## Run it
 
@@ -51,7 +56,7 @@ and failed judge calls are reported but not scored.
 
 ## Cases
 
-`dev/` holds 14 cases for development and `holdout/` holds 8 held-back cases.
+`dev/` holds 17 cases for development and `holdout/` holds 9 held-back cases.
 Each case has a `prompt.md` (frontmatter, then the question and the content)
 and `graders/`. Every case allows Read, Glob, Grep, Skill, WebSearch, and
 WebFetch, with 25 turns and 600 seconds.
@@ -73,6 +78,11 @@ posts need permission to redistribute (see [NOTICE](../NOTICE.md)); private
 names and facts never belong in a case.
 
 ## Results
+
+These results predate the 2026-12-09 changes: the plain reading for "What does
+it actually mean?" requests, the paired dev cases, and the move of
+`layoff-email` from held-back to dev, replaced by two new held-back cases
+frozen before the Kagami change.
 
 Run on 2026-12-08 with Claude Code 2.1.339; Sonnet 5.5 answered and judged.
 **with** and **without** receive the same requests.

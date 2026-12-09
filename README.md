@@ -4,9 +4,12 @@
   <img src="pics/amaterasu-smooth-logo.svg" alt="Amaterasu — Bring the hidden to light" width="640">
 </p>
 
-**Give Kagami a URL or pasted text to review its claims, reasoning, numbers, and
-promises.** You get a short verdict, up to five findings with quotations and
-evidence, and an explanation of what Kagami could check.
+**Paste a post, memo, ad, or URL and ask “Is this true?” or “What does this
+actually mean?”** Kagami, the main skill, checks the claims, numbers, reasoning,
+and promises, and says plainly what the wording commits to. You get a short
+verdict (or a plain reading, when you ask what something means), up to five
+findings with quotations and evidence, and what it could not check. It reviews
+the text, never its author, and gives no overall score.
 
 Amaterasu provides four skills, which are instructions and references your AI
 assistant loads for a specific task. Start with Kagami for a critical review.
@@ -29,11 +32,11 @@ Defects fell from 2% to 1%, a 50-percentage-point decrease.
 > The decrease is **1 percentage point**, or **50% relative**. Checking the
 > measurements or explaining the change requires more evidence.
 
-Amaterasu is experimental. Review quality depends on the host model and the
-sources it can access. On a small [benchmark](evals/README.md#results), Kagami
-caught as many issues in held-back cases as the same question asked without
-it, made no false accusations, and checked public claims on the web, with
-longer answers.
+Amaterasu is experimental: quality depends on the host model and the sources
+it can reach. On a small [benchmark](evals/README.md#results), Kagami caught as
+many issues as the same question asked without it, made no false accusations,
+and checked public claims on the web instead of answering from memory. Its
+answers were longer and cost about twice as much.
 
 ## Contents
 
@@ -53,10 +56,8 @@ requires Node.js and npm. You can use the skills without Python.
 
 For other installation scopes, updates, manual copying, and troubleshooting,
 see the [installation guide](docs/installation.md). Tested versions and runtime
-limits are in the [portability contract](docs/compatibility.md). Kagami ran on
-Claude Code and OpenCode. On Codex it completed a review but read its references
-through a substitute tool because the shell sandbox failed. Pi installation and
-update work; the Pi runtime was not available for testing.
+limits are in the [portability contract](docs/compatibility.md): reviews were
+tested on Claude Code and OpenCode, while Codex and Pi have known limits.
 
 ### Claude Code
 
@@ -72,6 +73,10 @@ Start a new session in that project and send this prompt.
 ```text
 /amaterasu:kagami Review this claim. Defects fell from 2% to 1%, a 50-percentage-point decrease.
 ```
+
+After that you can simply ask, for example “Is this true?” or “What does this
+actually mean?” followed by the content; Claude chooses Kagami for most such
+requests.
 
 ### Codex
 
@@ -119,6 +124,20 @@ Run `/reload` or start a new session in that project, then send this prompt.
 
 ## Examples and use cases
 
+### Decode a corporate email
+
+```text
+We got this email this morning. What does it actually mean?
+[paste the email]
+```
+
+For a fictional layoff email, Kagami restates each passage plainly: “sunset
+certain roles”, followed by invites for “impacted team members”, means job cuts.
+It then names what the email leaves out, such as how many people are affected
+and what “deeply committed to supporting our people” includes. Where wording
+fixes no meaning, Kagami says so and asks the question that would settle it
+rather than guessing.
+
 Use the Kagami invocation for your host with the prompts below. When you
 review your own material, include your decision, any relevant dates, and the
 evidence you already have.
@@ -154,14 +173,10 @@ Comparison article: [paste text and date, or link]
 ```
 
 To find comparison material too, add: “Also search for similar public articles,
-posts, or videos.” Kagami reads the post and supplied sources first. When
-discovery is requested and public research is permitted, Kagami is instructed
-to reserve two of six searches for discovery before any corroboration searches.
-Claim checks can use the sources discovery finds and any unused slots. A match
-counts as repeating earlier coverage only when that passage
-is known to predate the post. Kagami reports additions relative to the sources it
-inspected and distinguishes added assertions from added evidence. Video coverage
-depends on accessible transcripts and visuals.
+posts, or videos.” Kagami reads what you supplied first and then runs a small,
+fixed number of searches. “Added” means new relative to the sources it
+inspected, not new to the world. Video coverage depends on accessible
+transcripts and visuals.
 
 ## Optional companions
 
@@ -225,6 +240,13 @@ The skills separate what a source says, what its evidence supports, and what
 follows from it. They distinguish missing evidence from contradictory evidence
 and assess the material without scoring people or inferring intent from a
 missed promise.
+
+Kagami's line between empty and meaningful corporate language draws on a study
+in which people rated computer-generated corporate statements and real executive
+quotes for “business savvy” ([Littrell, 2026](https://doi.org/10.1016/j.paid.2026.113699)).
+The study measures how readily people accept such statements; it does not
+validate scoring text, so Kagami gives no score. The benchmark includes paired
+cases modeled on its contrast.
 
 - [Benchmark](evals/README.md) compares Kagami with the same request made
   without it, and holds the latest results.
