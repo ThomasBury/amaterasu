@@ -1,0 +1,47 @@
+name: Review feedback
+description: Kagami or a companion missed something, flagged something unfairly, or was too long.
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use nonconfidential content only. Do not paste private messages, names, or internal documents.
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What went wrong?
+      options:
+        - Missed a real problem
+        - Flagged something unfairly
+        - Invented meaning or guessed intent
+        - Too long or unfocused
+        - Did not use the skill, or used it when it should not
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Your request and the content
+      description: The question you asked and the text or URL you supplied.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: The answer, or the relevant part
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host, model, and Amaterasu version
+      placeholder: Claude Code 2.1.339, Sonnet 5.5, Amaterasu 0.4.0
+    validations:
+      required: true
