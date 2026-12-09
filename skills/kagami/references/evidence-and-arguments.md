@@ -79,6 +79,24 @@ baseline, and evidence. “We aspire to make tools understandable” is a meanin
 aspiration, not a measurable commitment or proof of an outcome. Technical jargon
 is not empty merely because its audience needs an explanation.
 
+### Plain reading
+
+When the user asks what the material means, restate each consequential passage
+in plain words before assessing it:
+
+- **Clear:** say what it states or commits to, keeping its conditions and
+  qualifications.
+- **Euphemism:** when the context fixes a meaning, state that meaning plainly
+  and quote the context that fixes it. "Sunset certain roles", followed by
+  calendar invites for "impacted team members", means job cuts.
+- **Empty:** when the wording fixes nothing, say so. Name what is left unsaid
+  (who, what, how many, when) and the question that would settle it. Offer a
+  likely reading only as a labeled possibility, never as the plain meaning:
+  "realigning our talent pipeline" alone does not establish layoffs.
+
+Then note what a reader would expect the message to say but it omits, such as
+the number of people affected or the support offered.
+
 Split independently assessable clauses, but keep conditions and attribution
 attached. “The memo alleges a leak” can be supported by the memo while “a leak
 occurred” remains unresolved. Vague language may warrant clarification; it does
@@ -225,6 +243,12 @@ The source-access descriptions below come from the foundation review dated
 - [Platt, Strong Inference (1964)](https://pages.cs.wisc.edu/~markhill/science64_strong_inference.pdf):
   theoretical scientific practice for contrasting explanations. A transcription
   was inspected; this does not demonstrate effects in workplace communication.
+- [Littrell, corporate bullshit receptivity (2026)](https://doi.org/10.1016/j.paid.2026.113699):
+  empirical, four studies (N = 1,018). People rated generated corporate
+  statements and real executive quotes for "business savvy"; receptivity to the
+  generated ones was distinct from liking corporate speech in general. It
+  measures people, not text: it supports separating empty from meaningful
+  corporate language, not scoring messages or judging their authors.
 - [Oswald et al., lateral reading and search (2026)](https://pubmed.ncbi.nlm.nih.gov/42406504/):
   empirical randomized intervention, abstract inspected. Small effects and
   uncertain persistence limit claims about benefits here. Investigating a source

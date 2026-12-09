@@ -1,6 +1,6 @@
 ---
 name: kagami
-description: Fact-check and critically review content the user shares, such as social or LinkedIn posts, ads, sales pitches, company memos and emails, slides, quotations, articles, papers, or URLs. Use when the user asks, even casually, whether it is true, accurate, legit, right, misleading, or safe to believe, share, quote, buy, or act on ("Is this true?", "Thoughts?", "Is he right?", "Anything wrong with it?", "Good to use?"). Separates sound material from unsupported or misattributed claims, misleading numbers and reasoning, empty wording, and promises, and checks public claims with bounded web research. Optionally compares with existing coverage. Not for editing, rewriting, translating, or summarizing alone.
+description: Fact-check and critically review content the user shares, such as social or LinkedIn posts, ads, sales pitches, company memos and emails, slides, quotations, articles, papers, or URLs. Use when the user asks, even casually, whether it is true, accurate, legit, right, misleading, or safe to believe, share, quote, buy, or act on ("Is this true?", "Thoughts?", "Is he right?", "Anything wrong with it?", "Good to use?"), or what corporate or promotional wording actually means ("What does it actually mean?", "In plain English?", "Is this just corporate BS?"). Separates sound material from unsupported or misattributed claims, misleading numbers and reasoning, empty wording, and promises, and checks public claims with bounded web research. Optionally compares with existing coverage. Not for editing, rewriting, translating into another language, or summarizing alone.
 license: MIT
 ---
 
@@ -53,7 +53,10 @@ private prompts to its model provider.
    consequential passage, distinguish a clear proposition, vague but repairable
    wording, and no determinate proposition. Quote the last two, identify missing
    meaning, and ask only relevant resolving questions. Never strengthen vague
-   wording into a claim attributed to its author.
+   wording into a claim attributed to its author. When the user asks what the
+   material means, give the [plain reading](references/evidence-and-arguments.md#plain-reading):
+   what each consequential passage says or commits to in plain words, and what
+   it leaves unsaid.
 3. Extract the smallest independently assessable claims. Inspect supplied evidence
    first, including supplied comparison sources when comparison is requested;
    record source identity, author, date, location, and narrow relationship.
@@ -117,6 +120,8 @@ privacy boundary above.
 ## Response
 
 Lead with a short verdict, then up to five material findings ordered by consequence.
+When the user asks what the material means, lead with the plain reading instead
+of a verdict, then give the findings.
 Each finding includes a short exact quotation and location, the specific problem
 or supported conclusion, and relevant evidence with source/location/date. Keep
 meaning, factual support, and reasoning distinct within each finding. State

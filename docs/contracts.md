@@ -40,8 +40,9 @@ private prompts to its model provider.
 corporate rhetoric, factual support, arguments, numbers, and technical or product
 claims and promises in URLs, pasted posts, ads, pitches, memos, slides, quotations,
 articles, or papers, including casual requests such as “Is this true?”,
-“Thoughts?”, or “Good to use?”. Do not silently turn an ordinary editing,
-translation, or summary request into a credibility investigation.
+“Thoughts?”, or “Good to use?”, and requests for what corporate or promotional
+wording actually means. Do not silently turn an ordinary editing, translation,
+or summary request into a credibility investigation.
 
 **Inputs:** a URL, pasted post, article, or paper, relevant context, and supplied
 evidence. Retrieve the reviewed item and supplied comparison sources with available
@@ -57,7 +58,10 @@ conclusion.
 
 1. Classify consequential passages as clear propositions, vague but repairable,
    or having no determinate proposition. Quote gaps in meaning and ask resolving
-   questions without strengthening the source.
+   questions without strengthening the source. When asked what the material
+   means, restate each consequential passage plainly: state a euphemism's
+   meaning only when the context fixes it, and otherwise name what is left
+   unsaid without guessing intent.
 2. Extract assessable claims with original wording and locations. Inspect
    evidence, dates, comparison conditions, and source independence.
    Inspect supplied evidence first, then follow the public/private research
@@ -109,7 +113,7 @@ supplied text and offer the public checks. Recompute numbers, with a calculation
 tool when available. Without a tool or access, mark claims not checked.
 
 **Output:** a short verdict followed by up to five material findings, ordered by
-consequence. Each includes a short exact quotation/location, the specific problem
+consequence; a request about meaning leads with the plain reading instead. Each includes a short exact quotation/location, the specific problem
 or supported conclusion, and relevant evidence with source/location/date or an
 explicit evidence gap. Keep meaning, factual support, and reasoning distinct.
 Recognize substantive, well-supported material; do not manufacture criticism or
