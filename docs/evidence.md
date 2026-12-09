@@ -38,6 +38,15 @@ rhetoric. The scale does not validate automated text classification, employee
 intelligence or integrity judgments, hiring decisions, or causal claims about
 organizational performance. Amaterasu will not rank employees.
 
+**Benchmark consequence (2026-12-09):** the scale contrasts algorithmically
+generated corporate statements with real executive quotes. The benchmark's
+`generated-vision-post` and `clean-coo-townhall` dev cases mirror that contrast
+with original text, testing that Kagami flags the empty side without calling
+the concrete side empty. That design detail comes from
+[Chuniversiteit's commentary](https://chuniversiteit.nl/blog/science/corporate-bullshit),
+inspected 2026-12-09; the publisher page (PII S0191886926000620) and the
+manuscript returned 403 that day.
+
 Sources: [published paper](https://doi.org/10.1016/j.paid.2026.113699);
 [author manuscript](https://www.researchgate.net/publication/400597536_The_Corporate_Bullshit_Receptivity_Scale_Development_validation_and_associations_with_workplace_outcomes).
 Inspected manuscript abstract, Study 3 decision-making measure (pp. 27–28), and
