@@ -18,7 +18,7 @@ def bench(tmp_path):
 
 
 def test_real_benchmark():
-    assert validate_benchmark(ROOT / 'evals') == 22
+    assert validate_benchmark(ROOT / 'evals') == 26
 
 
 def test_held_back_cases_are_frozen(bench):
