@@ -254,8 +254,9 @@ cases modeled on its contrast.
 - [Evidence register](docs/evidence.md) explains the methods and their limits.
 - [Roadmap](MILESTONES.md) records completed and planned work.
 
-To report a problem, share a nonconfidential example, your host and model, and
-what Kagami missed, unfairly flagged, or made unnecessarily verbose.
+To report a problem, [open a review feedback issue](https://github.com/ThomasBury/amaterasu/issues/new?template=review-feedback.yml)
+with a nonconfidential example, your host and model, and what Kagami missed,
+unfairly flagged, or made unnecessarily verbose.
 
 ## Why Amaterasu?
 
